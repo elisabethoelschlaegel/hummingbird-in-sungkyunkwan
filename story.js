@@ -1,7 +1,7 @@
 window.STORY={
 start:{money:100000,gpa:3,heart:6,jisim:0,family:0},
 places:{
-class:['Toegye Hall','退溪 · Toegye',367,197,'GPA +0.05','m','class'],library:['Central library','중앙도서관',856,209,'GPA +0.10  ♥ −½','manw','reading'],cafeteria:['Cafeteria','학생식당',564,429,'Meal stamp +1','maw','dining'],hall:['Myeongnyundang','明倫堂 · Lecture hall',1175,446,'♥ +½','maw','season'],shrine:['Daeseongjeon','大成殿 · Shrine',1285,802,'♥ +½','maw','shrine'],club:['Sketch club','미술반',736,610,'♥ +½','anw','club'],home:['Dorm','기숙사',803,799,'♥ +½','anw','dorm'],gate:['Main gate','정문',1370,591,'Call home','anw','street'],karaoke:['Back-gate noraebang','노래방',176,470,'₩ −10,000  ♥ +1','nw','karaoke'],cafe:['Coffee shop','다방',435,716,'₩ −2,000  ♥ +½','anw','cafe'],pc:['PC bang','피시방',185,840,'₩ −3,000  ♥ +½','anw','pc'],station:['Hyehwa station','혜화역',1042,978,'Call home','anw','street'],tutor:['Daechi-dong','대치동',0,0,'₩ +20,000','a','tutor']},
+class:['Toegye Hall','퇴계인문관',367,197,'GPA +0.05','m','class'],library:['Central library','중앙도서관',856,209,'GPA +0.10  ♥ −½','manw','reading'],cafeteria:['Cafeteria','학생식당',564,429,'Meal stamp +1','maw','dining'],hall:['Myeongnyundang','明倫堂 · Lecture hall',1175,446,'♥ +½','maw','season'],shrine:['Daeseongjeon','大成殿 · Shrine',1285,802,'♥ +½','maw','shrine'],club:['Sketch club','미술 동아리',736,610,'♥ +½','anw','club'],home:['Lodgings','숙소',790,829,'♥ +½','anw','dorm'],gate:['Main gate','정문',1370,591,'Call home','anw','street'],karaoke:['Back-gate noraebang','노래방',176,470,'₩ −10,000  ♥ +1','nw','karaoke'],cafe:['Coffee shop','다방',435,716,'₩ −2,000  ♥ +½','anw','cafe'],pc:['PC bang','피시방',185,840,'₩ −3,000  ♥ +½','anw','pc'],station:['Hyehwa station','혜화역',1042,978,'Call home','anw','street'],tutor:['Daechi-dong','대치동',0,0,'₩ +20,000','a','tutor']},
 credit:'Based on <i>House of Hummingbird</i> (벌새, Beolsae), written and directed by Kim Bora, 2018. A non-commercial class project by Elisabeth Oelschlägel.',title:'Hummingbird in Sungkyunkwan',
 menu:[['new','New game'],['continue','Continue'],['chapters','Start from a chapter'],['endings','Endings'],['field','Field notes'],['board','Photo board'],['settings','Settings'],['credits','Credits']],
 months:['SEP','OCT','NOV','DEC'],short:['morning','afternoon','night','weekend'],
@@ -10,32 +10,32 @@ Object.assign(window.STORY,{
 weeks:[['SEP',1,'1–4 September','first',null,'room',null],['SEP',2,'20–25 September',null,'tutor',null,'harvest'],['OCT',1,'4–9 October',null,null,null,'shop'],['OCT',2,'18–23 October',null,null,null,'copy'],['NOV',1,'1–6 November',null,null,'birthday',null],['NOV',2,'15–20 November','sick',null,null,'visit'],['DEC',1,'13–18 December',null,null,null,'bridge']],
 gaps:['','Two weeks pass. The glue on the poster dries.','The shop shutters come down before midnight again.','A week passes. The library runs out of chairs.','A week passes. Someone turns on the heating.','The last leaves stick to our shoes.','Three weeks pass. The first snow melts on the steps.'],
 monthNames:['September','October','November','December'],
-housing:{dorm:['Dorm','기숙사',100000,25000,'Two roommates. A curfew.'],hasuk:['Hasuk','하숙',80000,20000,'A boarding house. Supper at the landlady’s table.'],goshiwon:['Goshiwon','고시원',120000,25000,'My own tiny room. Thin walls. Lose half a heart every other week.']},
+housing:{dorm:['Shared room','자취방',100000,25000,'One roommate. Cook your own meals.'],hasuk:['Hasuk','하숙집',80000,20000,'A boarding house with meals. The gate shuts at eleven.'],goshiwon:['Goshiwon','고시원',120000,25000,'A tiny study room. Lose half a heart every other week.']},
 items:{sketchbook:['Young-ji’s sketchbook','An unfinished page at the club.'],ricecakes:['Rice cakes from the shop','Enough for three.'],dictionary:['Hanja dictionary','A little help in Hanmun reading.'],english:['English vocabulary book','A little help in College English.'],card:['A phone card','One more chance to call home.'],photo:['A family photo','Once, when I am down to one heart.']},
 cast:{eunhee:['Eun-hee','은희','First year · Confucian and Oriental Studies'],suhee:['Su-hee','수희','Her older sister'],daehoon:['Dae-hoon','대훈','Her older brother'],mother:['Mother','어머니 · Eomeoni','Runs the rice cake shop'],father:['Father','아버지 · Abeoji','Runs the mill'],hyejin:['Hye-jin','혜진','Keeps a PCS phone close'],migyeong:['Mi-gyeong','미경','Came to Seoul with one brown coat'],jiyeong:['Ji-yeong','지영','Shares her English class'],han:['Professor Han','한 교수 · Han gyosu','Eun-hee’s new Hanmun professor at SKKU, 1999'],yun:['Professor Yun','윤 교수 · Yun gyosu','College English'],dong:['Dong-hyeon','동현','Fifteen. A desk by the window.'],sora:['So-ra','소라','Fourteen. Draws in the shop.'],seonu:['Seon-u','선우','Sketch club sunbae · senior']},
 rules:{max:{heart:10,gpa:4.5,jisim:5,family:5},min:{heart:0,gpa:0,jisim:0,family:-5},danger:{money:20000,gpa:1.8,heart:2},fail:{heart:0,money:0,gpa:1.2},failNames:{heart:'burnout',money:'money',gpa:'grades'},gradeStep:.5,courseBonus:.5,stampGoal:5,clubGoal:2,girlGoal:3,joinLast:3,seen:3,top:4,low:2.5,proud:2,quiet:-2,pack:3,firstTutor:1,firstMonth:[0,2,4,6],anniversary:3,exams:[3,6]},
 actions:{work:{heart:-1},examStress:{heart:-1},shelve:{money:10000,heart:-2},class:{gpa:.05},skip:{gpa:-.25},library:{gpa:.1,heart:-1},home:{heart:1},cafeteria:{},hall:{heart:1},shrine:{heart:1},club:{heart:1},karaoke:{money:-10000,heart:2},pc:{money:-3000,heart:1},cafe:{money:-2000,heart:1},gate:{},station:{},tutor:{money:20000},milk:{money:-1000,heart:1},hand:{heart:1},stamp:{heart:1},sun:{heart:1},lonely:{heart:-1},late:{gpa:-.1},focus:{gpa:-.3},rescue:{heart:2},drill:{heart:-1},truth:{jisim:1},cakes:{jisim:1},phone:{money:-100},ward:{heart:1}},
 rest:['home','hall','shrine','club','karaoke','pc','cafe'],
 choices:{dinner:[['Promise to make them proud.',{family:2,heart:-1}],['Tell them I want to draw.',{heart:1,family:-2,jisim:1}],['Keep eating.',{heart:-1}]],tutor:[['Start the timer. Drill him.',{money:5000,heart:-1}],['Ask him what he wants to do.',{}]],girl:[['Sit down. Ask to see the next drawing.',{jisim:1}],['Point out the time. Her class starts soon.',{}]],harvest:[['Stay for the holiday.',{money:30000,family:2,heart:-1}],['Catch the night bus back.',{jisim:1,family:-2,heart:1}]],shop:[['Pull on an apron.',{money:20000,family:1,heart:-1}],['Say I have to study.',{family:-1,gpa:.05}]],copy:[['Meet Ji-yeong outside.',{heart:-1,jisim:1}],['Let my name stay on the copies.',{heart:-2,gpa:-.2}],['Take the receipt to Professor Yun.',{heart:-1}]],birthday:[['Go with them.',{money:-10000,heart:3,jisim:1,gpa:-.1}],['Take my books to the library.',{gpa:.1,heart:-1}]],sick:[['Get up. Go now.',{gpa:-.25,family:1,jisim:1}],['Stay until the end of class.',{gpa:.05,heart:-2,family:-1}]],bridge:[['I still draw the backs of people’s heads.',{}],['I met someone who draws rooms.',{}],['Today my sister waited for me.',{}]],call:[['Tell her how tired I am.',{family:-1,jisim:1}],['Ask about tomorrow’s orders.',{family:1}]],lamp:[['Ask her what happened.',{jisim:1,heart:-1}],['Find a broom.',{}]],curfew:[['Cover for her.',{jisim:1,heart:-1}],['Tell the truth.',{family:1}]],jacket:[['Order a club jacket.',{money:-20000,jisim:1}],['Borrow one for the photograph.',{}]],open:[['Show them the page.',{jisim:1}],['Turn to a clean sheet.',{}]]},
-endings:{money:['Back to the shop','₩ 0','I can’t afford to stay. I’ll work at the shop for now.','money'],grades:['Academic warning','GPA 1.2','My grades were too low to continue this semester.','gpa'],burnout:['Burnout','HEART 0','I’m too tired to go to class. I need a break.','heart'],passed:['Semester passed','合格 · Passed','I passed. I can come back next semester.'],hummingbird:['Hummingbird','','Eun-hee becomes someone’s Young-ji.']},
+endings:{money:['Back to the shop','₩ 0','I can’t afford to stay. I’ll work at the shop for now.','money'],grades:['Academic warning','GPA 1.2','I got a warning. I need to talk to my professor.','gpa'],burnout:['Burnout','HEART 0','I’m too tired to go to class. I need a break.','heart'],passed:['Semester passed','合格 · Passed','I passed. I can come back next semester.'],hummingbird:['Hummingbird','','Eun-hee becomes someone’s Young-ji.']},
 conditions:['Pass the semester','Help a girl like she was','Join the sketch club'],
 epilogue:['I came top of the class. I wish I had someone to tell.','I barely passed. I’m glad my friends are here.','My friends are waiting to celebrate with me.','I want a few minutes to myself before I call home.','Dad wants to put my grades up in the shop.','Mother asks if I can come early tomorrow.','Mum hardly said a word when I called.'],
 proverb:'相識滿天下 知心能幾人 · Many people know your face, but how many know your heart?',
 grades:[[4.5,'A+'],[4,'A0'],[3.5,'B+'],[3,'B0'],[2.5,'C+'],[2,'C0'],[1.5,'D+'],[1,'D0'],[0,'F']],courses:[['漢文講讀 · Hanmun reading',.3,'dictionary'],['儒學槪論 · Introduction to Confucian Studies',0,null],['大學英語 · College English',-.3,'english']],
-photos:[['01_eunma','Eunma Apartment','은마아파트','Eunma Apateu','PROLOGUE','Dinner table','A familiar corridor. Even the wrong door can look like home.','Five years later, the order of seats still tells her where she belongs.','The wrong door. The long corridor.'],['02_ricecake','Family rice cake shop','훼밀리떡집','Hwemilli Tteokjip','SEP','Chuseok at the shop','Filmed in Munjeong-dong; in the story, the family’s shop in Daechi-dong.','Who gets to go home when a family works through the holiday?','Rice flour on the sleeves of a whole family.'],['03_mido','Mido arcade','미도상가','Mido Sangga','OCT','The copied notes','In the stationery shop, Ji-suk gives the owner the family’s details.','At the copy counter another friend leaves Eun-hee’s name behind.','One friend gives a name.'],['04_hospital','National Police Hospital','경찰병원','Gyeongchal Byeongwon','NOV','Su-hee gets sick','A credited Garak-dong location. The exact ward is unconfirmed.','The quiet Eun-hee remembers from her own stay feels different beside her sister.','For once the ward meant quiet.'],['05_bridge','Seongsu Bridge','성수대교','Seongsu Daegyo','DEC','The bridge','In 1994 the sisters look across the Han from the Apgujeong side at dawn.','In December they return at dusk. Traffic moves across the rebuilt span.','The sisters by the river at dawn.']].map(([file,place,placeKo,roman,chapter,event,a,b,memory])=>({id:file.slice(0,2),file,place,placeKo,roman,chapter,event,date:'2026',focus:'50% 50%',notes:[a,b],memory})),
+photos:[['01_eunma','Eunma Apartment','은마아파트','Eunma Apateu','PROLOGUE','Dinner table','Eunma was one of several apartment filming sites. Remember the wrong door?','Five years later, the order of seats still tells her where she belongs.','The wrong door. The long corridor.'],['02_ricecake','Family rice cake shop','훼밀리떡집','Hwemilli Tteokjip','SEP','Chuseok at the shop','Filmed in Munjeong-dong; in the story, the family’s shop in Daechi-dong.','Who gets to go home when a family works through the holiday?','Rice flour on the sleeves of a whole family.'],['03_mido','Mido arcade','미도상가','Mido Sangga','OCT','The copied notes','Caught shoplifting, Ji-suk gives the shopkeeper Eun-hee’s home phone number.','In 1999, Ji-yeong blames Eun-hee for the copies.','Ji-suk gives the shopkeeper Eun-hee’s home number.'],['04_hospital','National Police Hospital','경찰병원','Gyeongchal Byeongwon','NOV','Su-hee gets sick','A filming location in Garak-dong. The film’s exact ward is unconfirmed.','This time it’s Su-hee in bed. Her illness is part of the game’s story.','For once the ward meant quiet.'],['05_bridge','Seongsu Bridge','성수대교','Seongsu Daegyo','DEC','The bridge','At dawn in 1994, the sisters and Su-hee’s boyfriend look out from Apgujeong.','In December 1999, the sisters return at dusk. Cars cross the rebuilt span.','Three figures by the Han at dawn.']].map(([file,place,placeKo,roman,chapter,event,a,b,memory])=>({id:file.slice(0,2),file,place,placeKo,roman,chapter,event,date:'2026',focus:'50% 50%',notes:[a,b],memory})),
 scenes:{},smallEvents:[],
-titles:{dinner:'Dinner table',bye:'Saying goodbye',first:'First class',room:'New roommates',tutor:'Tutoring a Daechi kid',harvest:'Chuseok at the shop',shop:'Saturday shift',mid:'Midterms',copy:'The copied notes',birthday:'Karaoke or library',sick:'Su-hee gets sick',visit:'Visit the hospital',final:'Finals',bridge:'The bridge',girl:'A page for So-ra',ward:'At the ward',end:'Your ending'},
+titles:{dinner:'Dinner table',bye:'Saying goodbye',first:'First class',room:'Moving in',tutor:'Tutoring a Daechi kid',harvest:'Chuseok at the shop',shop:'Saturday shift',mid:'Midterms',copy:'The copied notes',birthday:'Karaoke or library',sick:'Su-hee gets sick',visit:'Visit the hospital',final:'Finals',bridge:'The bridge',girl:'A page for So-ra',ward:'At the ward',end:'Your ending'},
 messages:{1004:'Su-hee sent me an angel.',8282:'Mother · Hurry, hurry.',1021:'Su-hee · It’s today.',486:'I love you.'},
 tip:['A morning away from class costs 0.25 GPA.','Choose a pin. Grey pins show when to come back.','A late night before an exam costs 0.10 GPA at karaoke or the PC room.','A free weekend. There’s time for one place.'],
 });
 Object.assign(window.STORY,{
-smallEvents:[['poster','cafeteria',s=>s.week===0],['rite','shrine',s=>s.chapter==='SEP'],['mentor','hall',()=>true],['festival','karaoke',s=>s.week===2&&s.slot===2],['lamp','home',s=>s.chapter==='OCT'&&s.slot===2],['curfew','home',s=>s.week===4],['call','station gate',()=>true],['stamp','cafeteria',()=>true],['phone','cafe',()=>true],['office','class',s=>s.flags.reported],['memory','club',s=>s.items.includes('sketchbook')&&s.flags.clubJoined],['jacket','club',s=>s.flags.clubJoined]].map(([scene,place,test])=>({scene,place,if:test})),
-rooms:{dorm:'the dorm',hasuk:'the shared room',goshiwon:'the kitchen'},
-smallTitles:{poster:'Still life, Thursdays',rite:'Seokjeon Daeje',mentor:'Under the ginkgos',festival:'The festival',lamp:'The glass lamp',curfew:'A name in the book',call:'A call home',stamp:'A square of ink',phone:'The new phone',office:'Office hours',memory:'The sketchbook',jacket:'The club jacket',open:'A place at the table',returnClub:'Another page',closedClub:'After sign-ups',loan:'The borrowed notes'},
+smallEvents:[['poster','cafeteria',s=>s.week===0],['rite','shrine',s=>s.week===0],['mentor','hall',()=>true],['festival','karaoke',s=>s.week===2&&s.slot===2],['lamp','home',s=>s.chapter==='OCT'&&s.slot===2],['curfew','home',s=>s.week===4],['call','station gate',()=>true],['stamp','cafeteria',()=>true],['phone','cafe',()=>true],['office','class',s=>s.flags.reported],['memory','club',s=>s.items.includes('sketchbook')&&s.flags.clubJoined],['jacket','club',s=>s.flags.clubJoined]].map(([scene,place,test])=>({scene,place,if:test})),
+rooms:{dorm:'our room',hasuk:'the boarding house',goshiwon:'the kitchen'},
+smallTitles:{poster:'Still life, Thursdays',rite:'Seokjeon Daeje',mentor:'Under the ginkgos',festival:'The festival',lamp:'The glass lamp',curfew:'The late return',call:'A call home',stamp:'A square of ink',phone:'The new phone',office:'Office hours',memory:'The sketchbook',jacket:'The club jacket',open:'A place at the table',returnClub:'Another page',closedClub:'After sign-ups',loan:'The borrowed notes'},
 statLabels:{money:'₩',heart:'♥',gpa:'GPA'},
 sceneBg:{dinner:'dinner',bye:'dinner',first:'toegye',room:'dorm',cakes:'dorm',tutor:'tutor',girl:'copy',harvest:'shop',shop:'shop',loan:'class',mid:'class',copy:'copy',birthday:'library',birthday_0:'karaoke',birthday_1:'reading',sick:'class',sick_0:'street',ward:'ward',visit:'ward',final:'class',bridge:'bridge',shop_1:'reading',shop_0:'shop',copy_2:'class',harvest_1:'street'},
 diaries:['The paper on my wall curls at the corners.','There is rice flour under my thumbnail.','The copy machine keeps going in my head.','I rewrote a page so I could sleep.','I can hear them sing through two walls.','My sister has started complaining about the food again.','On the bridge, our breath turns white.'],
-thresholdNotes:{money:'Check next week’s rent.',heart:'One heart left. Take time to rest.',gpa:'Academic warning at 1.2.'},
+thresholdNotes:{money:'Check next week’s rent.',heart:'One heart left. Take time to rest.',gpa:'The game ends at 1.20 GPA or below.'},
 limits:{minCost:0,fee:100,mark:5,warnHeart:2,photoBonus:2},
 closed:{m:'Morning only',maw:'Daytime only',anw:'After lunch',nw:'Opens at night',a:'Afternoons only'},
 preview:{class:'Toegye Hall of Humanities · Class',hall:'Myeongnyundang · The ginkgos',shrine:'Daeseongjeon · The shrine',station:'Hyehwa station · Payphone',gate:'Main gate · Payphone'},
@@ -408,7 +408,7 @@ window.STORY.scenes={
     "id": "bye:2",
     "who": "suhee",
     "face": "neutral",
-    "text": "The university called. A dorm bed just opened up."
+    "text": "A landlady called from Myeongnyun-dong. A student needs a roommate."
    },
    {
     "id": "bye:3",
@@ -420,7 +420,7 @@ window.STORY.scenes={
     "id": "bye:4",
     "who": "suhee",
     "face": "neutral",
-    "text": "No. You can call them back and decide."
+    "text": "No. I left her number by the phone."
    },
    {
     "id": "bye:5",
@@ -432,13 +432,13 @@ window.STORY.scenes={
     "id": "bye:6",
     "who": "mother",
     "face": "neutral",
-    "text": "What if you don’t want the dorm?"
+    "text": "What if you don’t want to share?"
    },
    {
     "id": "bye:7",
     "who": "suhee",
     "face": "neutral",
-    "text": "The boarding house has meals. You’d get your own room at the goshiwon."
+    "text": "There’s a hasuk with meals, or a little room at a goshiwon."
    },
    {
     "id": "bye:8",
@@ -609,7 +609,7 @@ window.STORY.scenes={
   ]
  },
  "room": {
-  "title": "New roommates",
+  "title": "Moving in",
   "chapter": "SEP",
   "week": 1,
   "slot": "night",
@@ -996,7 +996,7 @@ window.STORY.scenes={
     "id": "girl:7",
     "who": "sora",
     "face": "neutral",
-    "text": "I’ve got a few minutes before class. Want to see another one?"
+    "text": "I’ve got a few minutes before hagwon. Want to see another one?"
    }
   ]
  },
@@ -1215,7 +1215,7 @@ window.STORY.scenes={
     "id": "harvest:22",
     "who": "eunhee",
     "face": "neutral",
-    "text": "I told my housemates I’d be back tonight."
+    "text": "I told the girls I’d be back tonight."
    },
    {
     "id": "harvest:23",
@@ -1297,7 +1297,7 @@ window.STORY.scenes={
     "id": "harvest_0:6",
     "who": "eunhee",
     "face": "neutral",
-    "text": "At 차례 (charye), the men honour our ancestors. We’re still cooking.",
+    "text": "It’s Chuseok morning. Dad and Dae-hoon bow at 차례 (charye). We’re still in the kitchen.",
     "thought": true
    },
    {
@@ -1436,7 +1436,7 @@ window.STORY.scenes={
    {
     "id": "shop:0",
     "who": "mother",
-    "text": "Eun-hee, can you work this Saturday?",
+    "text": "Eun-hee, can you work tomorrow?",
     "face": "neutral"
    },
    {
@@ -1448,7 +1448,7 @@ window.STORY.scenes={
    {
     "id": "shop:2",
     "who": "eunhee",
-    "text": "This Saturday? My English midterm is coming up.",
+    "text": "Tomorrow? My English midterm is coming up.",
     "face": "neutral"
    },
    {
@@ -1492,7 +1492,7 @@ window.STORY.scenes={
    {
     "id": "shop_1:0",
     "who": "eunhee",
-    "text": "Sorry, Mum. I need Saturday to study.",
+    "text": "Sorry, Mum. I need tomorrow to study.",
     "face": "neutral"
    },
    {
@@ -1535,7 +1535,7 @@ window.STORY.scenes={
    {
     "id": "mid:3",
     "who": "eunhee",
-    "text": "How did this year’s test get in there?",
+    "text": "That undated page in my jokbo was this year’s test. Even the questions match.",
     "face": "neutral",
     "thought": true
    },
@@ -2161,7 +2161,7 @@ window.STORY.scenes={
     "who": "eunhee",
     "face": "neutral",
     "thought": true,
-    "text": "I was here at fourteen. It was quieter than home."
+    "text": "When I was fourteen, my hospital ward was quieter than home."
    },
    {
     "id": "ward:4",
@@ -2358,7 +2358,7 @@ window.STORY.scenes={
     "who": "eunhee",
     "face": "neutral",
     "thought": true,
-    "text": "I remember how quiet it was when I stayed here at fourteen."
+    "text": "I remember the quiet of my own hospital stay at fourteen."
    },
    {
     "id": "visit_stay:8",
@@ -3434,7 +3434,7 @@ window.STORY.scenes={
   ]
  },
  "home0": {
-  "title": "Dorm",
+  "title": "Lodgings",
   "chapter": null,
   "week": null,
   "slot": null,
@@ -3464,7 +3464,7 @@ window.STORY.scenes={
   ]
  },
  "home1": {
-  "title": "Dorm",
+  "title": "Lodgings",
   "chapter": null,
   "week": null,
   "slot": null,
@@ -3499,7 +3499,7 @@ window.STORY.scenes={
   ]
  },
  "home2": {
-  "title": "Dorm",
+  "title": "Lodgings",
   "chapter": null,
   "week": null,
   "slot": null,
@@ -4336,7 +4336,7 @@ window.STORY.scenes={
     "id": "mentor:8",
     "who": "eunhee",
     "face": "neutral",
-    "text": "She died five years ago."
+    "text": "She died the year I was fourteen."
    },
    {
     "id": "mentor:wait",
@@ -4413,7 +4413,7 @@ window.STORY.scenes={
     "id": "lamp:0",
     "who": "",
     "face": "neutral",
-    "text": "In our dorm room, Hye-jin is still holding her phone when Mi-gyeong walks in."
+    "text": "At the house, Hye-jin is still holding her phone when Mi-gyeong walks in."
    },
    {
     "id": "lamp:1",
@@ -4518,7 +4518,7 @@ window.STORY.scenes={
   ]
  },
  "curfew": {
-  "title": "A name in the book",
+  "title": "The late return",
   "chapter": null,
   "week": null,
   "slot": null,
@@ -4529,7 +4529,7 @@ window.STORY.scenes={
     "id": "curfew:0",
     "who": "",
     "face": "neutral",
-    "text": "The dorm’s front door clicks shut long after curfew."
+    "text": "The front door clicks shut late at night."
    },
    {
     "id": "curfew:1",
@@ -4541,20 +4541,20 @@ window.STORY.scenes={
     "id": "curfew:2",
     "who": "hyejin",
     "face": "neutral",
-    "text": "My friend missed her bus. I waited until her dad came."
+    "text": "I got in late last night. I waited with a friend who missed her bus."
    },
    {
     "id": "curfew:3",
     "who": "eunhee",
     "face": "neutral",
-    "text": "The front desk wants a name. What do I say?",
+    "text": "{lateQuestion}",
     "thought": true
    },
    {
     "id": "curfew:4",
     "who": "hyejin",
     "face": "tense",
-    "text": "Don’t tell them. They’ll call my parents."
+    "text": "{lateReply}"
    },
    {
     "id": "curfew:5",
@@ -4571,7 +4571,7 @@ window.STORY.scenes={
   ]
  },
  "curfew_0": {
-  "title": "A name in the book",
+  "title": "The late return",
   "chapter": null,
   "week": null,
   "slot": null,
@@ -4582,7 +4582,7 @@ window.STORY.scenes={
     "id": "curfew_0:0",
     "who": "eunhee",
     "face": "neutral",
-    "text": "It was me. I went out to check the door."
+    "text": "It was me. I went downstairs to check the door."
    },
    {
     "id": "curfew_0:1",
@@ -4600,7 +4600,7 @@ window.STORY.scenes={
   ]
  },
  "curfew_1": {
-  "title": "A name in the book",
+  "title": "The late return",
   "chapter": null,
   "week": null,
   "slot": null,
@@ -4611,7 +4611,7 @@ window.STORY.scenes={
     "id": "curfew_1:0",
     "who": "eunhee",
     "face": "neutral",
-    "text": "Hye-jin just came in."
+    "text": "It was Hye-jin. She was helping a friend."
    },
    {
     "id": "curfew_1:1",
@@ -4623,7 +4623,7 @@ window.STORY.scenes={
     "id": "curfew_1:2",
     "who": "hyejin",
     "face": "neutral",
-    "text": "All right. I’ll call home myself."
+    "text": "I’ll explain what happened myself."
    }
   ]
  },
@@ -4936,7 +4936,7 @@ window.STORY.scenes={
     "id": "memory:1",
     "who": "eunhee",
     "face": "neutral",
-    "text": "Young-ji gave me this sketchbook five years ago.",
+    "text": "Young-ji sent me this sketchbook when I was fourteen.",
     "thought": true
    },
    {
@@ -5740,7 +5740,7 @@ window.STORY.scenes={
     "id": "girl5:3",
     "who": "sora",
     "face": "neutral",
-    "text": "I have to leave for the academy soon."
+    "text": "I have to leave for hagwon soon."
    },
    {
     "id": "girl5:4",
@@ -5858,7 +5858,7 @@ window.STORY.scenes={
    {
     "id": "accuse:3",
     "who": "yun",
-    "text": "Your handwriting is on the copies. Who handed them out?",
+    "text": "Your handwriting is on all four copies. Who handed them out?",
     "face": "neutral"
    },
    {
@@ -5944,7 +5944,7 @@ window.STORY.scenes={
    {
     "id": "verdict2:1",
     "who": "yun",
-    "text": "This proves you didn’t hand them out. Your grade stays the same.",
+    "text": "The others said she handed them out. This confirms it. Your grade won’t change.",
     "face": "neutral"
    },
    {
@@ -6013,16 +6013,16 @@ window.STORY.scenes={
 window.STORY.shots={"prologue":["01.jpg","02.jpg","03.jpg","04.jpg","05.jpg","06.jpg","07.jpg","08.jpg","09.jpg","10.jpg","11.jpg"],"end_money":["01.jpg","02.jpg","03_02_ricecake.jpg","04.jpg","05.jpg"],"end_grades":["01.jpg","02.jpg","03.jpg","04.jpg","05.jpg"],"end_burnout":["01.jpg","02.jpg","03.jpg","04.jpg","05.jpg"],"end_passed":["01.jpg","02.jpg","03.jpg","04.jpg","05.jpg","06_01_eunma.jpg","07.jpg"],"end_hummingbird":["01.jpg","02.jpg","03.jpg","04.jpg","05.jpg","06.jpg","07.jpg","08_05_bridge.jpg","09.jpg"]};
 window.STORY.captions={"prologue":["Today I take the Suneung, Korea’s university entrance exam.","Mother was up before five making my lunch.","She wrote my name on the lid.","My first choice is Sungkyunkwan University in Seoul.","One last answer. Then I put my pen down.","All I can think about is getting in.","After weeks of waiting, I went to campus to check the results.","I found my number on the list. 0321. I got in.","I picked up my admission letter at the university.","I took it home. Dad read “Accepted” out loud.","Hummingbird in Sungkyunkwan"],"end_money":["There was a line for the day I’d come back.","I left it blank.","I knew the way here by heart.","Mother tied my apron from behind.","By noon I could fold the paper again."],"end_grades":["The room was empty when I went back.","My name was in the usual place.","I watched the blank space below it.","The stamp came down crooked.","I folded it with the red on the inside."],"end_burnout":["I heard the last bus go by.","The desk was only three steps away.","I couldn’t get up to turn off the lamp.","I remembered Young-ji’s quiet voice.","One finger at a time, she used to say."],"end_passed":["I read it twice. I’d passed.","The snow was already turning blue.","Someone had left flowers by the stone.","One more ring, I thought.","Then I heard the plates in the sink.","I told them I’d passed.","Mother asked when I’d be home."],"end_hummingbird":["At sketch club, they kept my chair for me.","I brought two pencils to the shop.","So-ra started with the window.","I waited while she drew the other chair.","She said I could sit wherever I liked.","I’d saved two leaves from October.","I took the drawing down to the river.","Su-hee and I stood there until dusk.","On the back she’d written, “Come again.”"]};
 Object.assign(window.STORY,{
-intro:'This story mentions family violence, illness and a real disaster. The Seongsu Bridge collapse is never shown.',synopsis:'Seoul, 1999. Five years after the film, Eun-hee starts her winter semester at Sungkyunkwan University.',spring:'She commuted from Daechi-dong all spring.',
+intro:'This story mentions family violence, illness and a real disaster. The Seongsu Bridge collapse is never shown.',synopsis:'Seoul, 1999. Five years after the film, Eun-hee starts her second semester at Sungkyunkwan University.',spring:'She commuted from Daechi-dong all spring.',
 photoEvents:{dinner:0,harvest:1,copy:2,sick:3,bridge:4},
 codeEvents:{room:1004,shop:8282,sick:8282},
 messagesMore:{1004:'삐삐 (ppippi) · Pager codes: 1004 means angel. 8282 means hurry. 486 means I love you.',1021:'',8282:'I need a payphone.'},
 durations:{prologue:65,end_money:25,end_grades:25,end_burnout:25,end_passed:35,end_hummingbird:50},
 girlChoices:[['Ask what it looks like underneath.','Remind her about class.'],['See where she moved the desks.','Fold it up before class.'],['Ask what she changed.','Tell her to get ready for the academy.'],['Ask about the second sheet.','Leave her a few minutes to wash up.'],['Pull up a stool. Turn the page.','Hold her place while she gets her coat.']],
-glossary:[['수능 · Suneung','University entrance exam.'],['추석 · Chuseok','Harvest holiday. Songpyeon are half-moon rice cakes. Charye is a family ancestor rite.'],['족보 · Jokbo','Past exam papers passed down by students.'],['한문 · Hanmun','Classical Chinese texts. Hanja are Chinese characters used in Korean.'],['성균관 · Seonggyungwan','Sungkyunkwan, the royal academy founded in 1398.'],['지심 · Jisim','知心 · Knowing someone’s heart.'],['언니 · Eonni','An older sister, as addressed by a girl or woman.'],['선배 · Sunbae','A senior. Gyosu-nim is a respectful way to address a professor.'],['노래방 · Noraebang','A private singing room. PC bang is a computer room.'],['하숙 · Hasuk','Boarding house with meals. Goshiwon is a tiny rented study room.'],['신삼문 · Sinsammun','神三門 · Three-door spirit gate. Dongjae and Seojae: 東齋 西齋 · east and west dormitories.'],['은행 · Eunhaeng','銀杏 · Ginkgo. Both old trees stand within one enclosure.'],['명륜당 · Myeongnyundang','明倫堂 · Lecture hall. Daeseongjeon, 大成殿, is the shrine to Confucius.'],['삐삐 · Ppippi','Pager. 1004 angel · 8282 hurry · 486 I love you.'],['촬영 예정 · Chwaryeong yejeong','Shoot scheduled. Only original fieldwork goes inside the black prints.'],['혜화역 · Hyehwa yeok','Hyehwa station. Jeongmun: main gate. Daechi-dong: the tutoring district.'],['다방 · Dabang','A coffee shop. Gisuksa: dorm. Haksaeng sikdang: student cafeteria.'],['유학·동양학부 · Yuhak·Dongyanghakbu','Confucian and Oriental Studies.'],['중앙도서관 · Jungang doseogwan','Central library. Misulban: art club.'],['석전대제 · Seokjeon Daeje','釋奠大祭 · A ceremony honoring Confucius.']]
+glossary:[['수능 · Suneung','University entrance exam.'],['추석 · Chuseok','Harvest holiday. Songpyeon are half-moon rice cakes. Charye is a family ancestor rite.'],['족보 · Jokbo','Past exam papers passed down by students.'],['한문 · Hanmun','Classical Chinese texts. Hanja are Chinese characters used in Korean.'],['성균관 · Seonggyungwan','Sungkyunkwan, the royal academy founded in 1398.'],['지심 · Jisim','知心 · Knowing someone’s heart.'],['언니 · Eonni','An older sister, as addressed by a girl or woman.'],['선배 · Sunbae','A senior. Gyosu-nim is a respectful way to address a professor.'],['노래방 · Noraebang','A singing room. PC bang: computer café. Hagwon (학원): private academy.'],['하숙 · Hasuk','A boarding house with meals. 자취방: self-catering room. 고시원: tiny study room.'],['신삼문 · Sinsammun','神三門 · Three-door spirit gate. Dongjae and Seojae: 東齋 西齋 · east and west dormitories.'],['은행 · Eunhaeng','銀杏 · Ginkgo. Both old trees stand within one enclosure.'],['명륜당 · Myeongnyundang','明倫堂 · Lecture hall. Daeseongjeon, 大成殿, is the shrine to Confucius.'],['삐삐 · Ppippi','Pager. 1004 angel · 8282 hurry · 486 I love you.'],['촬영 예정 · Chwaryeong yejeong','Shoot scheduled. Only original fieldwork goes inside the black prints.'],['혜화역 · Hyehwa yeok','Hyehwa station. Jeongmun: main gate. Daechi-dong: the tutoring district.'],['다방 · Dabang','A traditional coffee shop.'],['유학·동양학부 · Yuhak·Dongyanghakbu','Confucian and Oriental Studies.'],['중앙도서관 · Jungang doseogwan','Central library. A dongari (동아리) is a student club.'],['석전대제 · Seokjeon Daeje','釋奠大祭 · A ceremony honoring Confucius.']]
 });
 window.STORY.diariesPlanner=['One place per slot. There’s a sketch club poster in the cafeteria.','A new pupil in Daechi-dong. I should leave time for the train.','The paper shop shuts early on Saturdays.','Midterms on Friday. A late night out will cost me.','Mi-gyeong has been humming the same eight bars.','I keep checking the clip on my pager.','Finals on Friday. I said I’d meet my sister.'];
-window.STORY.lodging={dorm:'Three beds. The curfew card is pinned above the light switch.',hasuk:'The landlady has set aside three bowls of rice for the boarders.',goshiwon:'Three separate keys. Through the kitchen wall I can hear someone turn a page.'};
+window.STORY.lodging={dorm:'Two beds, a desk and a window overlooking the lane.',hasuk:'The landlady has set aside three bowls of rice for the boarders.',goshiwon:'Three separate keys. Through the kitchen wall I can hear someone turn a page.'};
 
 Object.assign(window.STORY,{handText:'Young-ji’s exercise. One finger at a time.',rescueText:'In the family photo my sister is looking at me.',onboarding:'The gold pins are a place to start. The poster is in the cafeteria.',memoryObjects:['photo','ricecakes','dictionary','card','sketchbook']});
 Object.assign(window.STORY,{
@@ -6038,18 +6038,18 @@ Object.assign(window.STORY,{
 
 // Plain-language scene cues. The weekly rules above are unchanged.
 Object.assign(window.STORY,{
- spring:'March to June, 1999. I took the subway to class from home every day. For autumn, I need a room near campus.',
- synopsis:'You’re Eun-hee. You love drawing. Your family runs a small rice cake shop in Seoul. Today you take the exam that could get you into university.',
- intro:'Help her get through the semester. You’ll choose what to say, where to go and when to rest. This story mentions family violence, illness and loss.',
- gaps:['I’ve moved closer to campus. Classes start today.','Two weeks later. This afternoon I start my first tutoring job.','October. Mother needs help at the shop, and midterms are coming.','Midterms are this week. I need time to study.','November. It’s Mi-gyeong’s birthday. My paper is due tomorrow.','Two weeks later. I’m back in Professor Han’s class.','December. One week of classes left, then finals.'],
+ spring:'Spring 1999. I commuted from Daechi-dong every day. For my second semester, September to December, I want a room near campus.',
+ synopsis:'Seoul, 18 November 1998. You’re Eun-hee. You love drawing. Today you sit the Suneung, Korea’s university entrance exam.',
+ intro:'This imagined continuation of House of Hummingbird follows you into autumn 1999 at SKKU. The story includes family violence, illness and loss.',
+ gaps:['I’ve moved to Myeongnyun-dong. My second semester starts today.','Two weeks later. This afternoon I start my first tutoring job.','October. Mother needs help at the shop, and midterms are coming.','Midterms are this week. I need time to study.','November. It’s Mi-gyeong’s birthday. My paper is due tomorrow.','Two weeks later. I’m back in Professor Han’s class.','December. Finals on Friday. I promised to meet Su-hee afterwards.'],
  diaries:['I met Hye-jin and Mi-gyeong. We laughed about a moth.','I taught my first lesson. Then I went home for Chuseok.','Ji-yeong borrowed my notes. I hope I get them back before midterms.','Midterms are over. I keep thinking about the copies with my name on them.','It was Mi-gyeong’s birthday. Tomorrow I have a paper to hand in.','Su-hee is getting better. She’s complaining about the hospital food again.','My exams are over. My sister and I went to the river.'],
- lodging:{dorm:'Tonight I meet the two students who share my dorm room.',hasuk:'I live in a hasuk, a boarding house where we share meals.',goshiwon:'At the goshiwon, each of us has a tiny room. We share a kitchen.'},
+ lodging:{dorm:'Tonight I meet my roommate and the girl next door.',hasuk:'I live in a hasuk, a boarding house where we share meals.',goshiwon:'At the goshiwon, each of us has a tiny room. We share a kitchen.'},
  roles:{eunhee:'You',mother:'Your mother',father:'Your father',suhee:'Your older sister',daehoon:'Your older brother',han:'Your Hanmun professor',yun:'Your English professor',hyejin:'Your housemate',migyeong:'Your housemate',jiyeong:'Your classmate',seonu:'Sketch club senior',sora:'A girl who draws',dong:'Your tutoring student'},
  where:{dinner:'At home in Daechi-dong',class:'Toegye Hall · Classroom',toegye:'On campus · Toegye Hall',dorm:'At your lodgings',tutor:'Dong-hyeon’s home',copy:'Mido arcade · Daechi-dong',shop:'Your family’s rice cake shop',library:'Library · After dark',reading:'Central library',ward:'Hospital · Su-hee’s room',bridge:'Han River · Seongsu Bridge',street:'On the street',cafe:'Coffee shop',pc:'PC room',karaoke:'Karaoke room',dining:'Student cafeteria',shrine:'Daeseongjeon · Shrine',club:'Sketch club room'},
  questions:{dinner:'What do you tell your family?',tutor:'How will you teach Dong-hyeon?',girl:'Do you make time for So-ra?',harvest:'Stay to help at home or go back to campus?',shop:'Your mother needs help on Saturday. What do you do?',copy:'Your name is on the copies. How do you respond?',birthday:'Celebrate with Mi-gyeong or study?',sick:'Su-hee is in hospital. Leave class now?',bridge:'What will you write to Young-ji?',call:'What do you say on the phone?',lamp:'How do you help?',curfew:'Will you cover for her?',jacket:'Do you want a club jacket?',open:'Do you show the club your drawing?'},
- locationNotes:['You brought your admission letter home. Your family is waiting for dinner.','It’s the harvest holiday. Your family is busy making rice cakes.','Someone copied your study notes. Your name is on the pages.','Your sister Su-hee is ill. Your mother is trying to reach you.','After finals, you and Su-hee return to the river where you stood five years ago.'],
- housingHelp:{hasuk:'Boarding house with meals',dorm:'Shared university room',goshiwon:'Small private study room'},
- letterStory:'I checked the results on campus. My number, 0321, was on the list. I picked up my letter there and brought it home.',
+ locationNotes:['You brought your admission letter home. Your family is waiting for dinner.','Chuseok eve. In Daechi-dong, your family is making rice cakes.','Someone copied your study notes. Your name is on the pages.','Your sister Su-hee is ill. Your mother is trying to reach you.','After finals, you and Su-hee return to the south bank of the Han.'],
+ housingHelp:{hasuk:'Boarding house with meals',dorm:'A room shared off campus',goshiwon:'Small private study room'},
+ letterStory:'By early February I knew. There was my number, 0321, on the list. I brought the letter home.',
  photoLinks:['Dinner at home','The family shop','The copied notes','A call from home','Back at the river']
 });
 window.STORY.messages[1004]='Su-hee · A little angel for my sister.';
@@ -7283,9 +7283,9 @@ Object.assign(window.STORY,{
   "open": "Show them your drawing?"
  },
  "lodging": {
-  "dorm": "Three beds. Which one is mine?",
-  "hasuk": "I hope the meals here are good.",
-  "goshiwon": "My own room. Even if it is tiny."
+  "dorm": "Two beds, one desk. My new roommate’s here, and so is the girl next door.",
+  "hasuk": "The landlady says the three of us will eat together downstairs.",
+  "goshiwon": "Three little rooms off one corridor. I can hear every word through the wall."
  },
  "girlChoices": [
   [
@@ -7320,13 +7320,13 @@ Object.assign(window.STORY,{
   ]
  },
  "gaps": [
-  "I’ve moved closer to campus. Classes start today.",
-  "Two weeks later. My first lesson is this afternoon.",
-  "October. Two weeks until midterms.",
+  "I’ve moved to Myeongnyun-dong. My second semester starts today.",
+  "My first tutoring lesson is this afternoon. Chuseok is on Friday.",
+  "October. Less than three weeks until my English midterm.",
   "My English midterm is on Friday.",
-  "November. My first class since midterms.",
+  "November. I still don’t know where to sit in English.",
   "Two weeks later. I’m back in Professor Han’s class.",
-  "December. One week of classes left, then finals."
+  "December. Finals on Friday. I promised to meet Su-hee afterwards."
  ],
  "sceneBg": {
   "dinner": "dinner",
@@ -7371,7 +7371,7 @@ Object.assign(window.STORY,{
   "mentor": "Under the ginkgos",
   "festival": "The festival",
   "lamp": "The glass lamp",
-  "curfew": "A name in the book",
+  "curfew": "The late return",
   "call": "A call home",
   "stamp": "A square of ink",
   "phone": "The new phone",
@@ -7393,10 +7393,10 @@ Object.assign(window.STORY,{
  },
  "locationNotes": [
   "You brought your admission letter home. Your family is waiting for dinner.",
-  "It’s the harvest holiday. Your family is busy making rice cakes.",
+  "Chuseok eve. In Daechi-dong, your family is making rice cakes.",
   "Who made four copies of my answers?",
   "Your sister Su-hee is ill. Your mother is trying to reach you.",
-  "After finals, you and Su-hee return to the river where you stood five years ago."
+  "After finals, you and Su-hee return to the south bank of the Han."
  ],
  "diaries": [
   "I met Hye-jin and Mi-gyeong. We laughed about a moth.",
