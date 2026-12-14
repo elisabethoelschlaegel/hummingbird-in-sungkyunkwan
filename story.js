@@ -13,12 +13,12 @@ monthNames:['September','October','November','December'],
 housing:{dorm:['Shared room','자취방',100000,25000,'One roommate. Cook your own meals.'],hasuk:['Hasuk','하숙집',80000,20000,'A boarding house with meals. The gate shuts at eleven.'],goshiwon:['Goshiwon','고시원',120000,25000,'A tiny study room. Lose half a heart every other week.']},
 items:{sketchbook:['Young-ji’s sketchbook','An unfinished page at the club.'],ricecakes:['Rice cakes from the shop','Enough for three.'],dictionary:['Hanja dictionary','A little help in Hanmun reading.'],english:['English vocabulary book','A little help in College English.'],card:['A phone card','One more chance to call home.'],photo:['A family photo','Once, when I am down to one heart.']},
 cast:{eunhee:['Eun-hee','은희','First year · Confucian and Oriental Studies'],suhee:['Su-hee','수희','Her older sister'],daehoon:['Dae-hoon','대훈','Her older brother'],mother:['Mother','어머니 · Eomeoni','Runs the rice cake shop'],father:['Father','아버지 · Abeoji','Runs the mill'],hyejin:['Hye-jin','혜진','Keeps a PCS phone close'],migyeong:['Mi-gyeong','미경','Came to Seoul with one brown coat'],jiyeong:['Ji-yeong','지영','Shares her English class'],han:['Professor Han','한 교수 · Han gyosu','Eun-hee’s new Hanmun professor at SKKU, 1999'],yun:['Professor Yun','윤 교수 · Yun gyosu','College English'],dong:['Dong-hyeon','동현','Fifteen. A desk by the window.'],sora:['So-ra','소라','Fourteen. Draws in the shop.'],seonu:['Seon-u','선우','Sketch club sunbae · senior']},
-rules:{max:{heart:10,gpa:4.5,jisim:5,family:5},min:{heart:0,gpa:0,jisim:0,family:-5},danger:{money:20000,gpa:1.8,heart:2},fail:{heart:0,money:0,gpa:1.2},failNames:{heart:'burnout',money:'money',gpa:'grades'},gradeStep:.5,courseBonus:.5,stampGoal:5,clubGoal:2,girlGoal:3,joinLast:3,seen:3,top:4,low:2.5,proud:2,quiet:-2,pack:3,firstTutor:1,firstMonth:[0,2,4,6],anniversary:3,exams:[3,6]},
+rules:{max:{heart:10,gpa:4.5,jisim:5,family:5},min:{heart:0,gpa:0,jisim:0,family:-5},danger:{money:20000,gpa:1.8,heart:2},fail:{heart:0,money:0,gpa:1.2},failNames:{heart:'burnout',money:'money',gpa:'grades'},gradeStep:.5,courseBonus:.5,stampGoal:5,clubGoal:2,mentorGoal:3,joinLast:3,seen:3,top:4,low:2.5,proud:2,quiet:-2,pack:3,firstTutor:1,firstMonth:[0,2,4,6],anniversary:3,exams:[3,6]},
 actions:{work:{heart:-1},examStress:{heart:-1},shelve:{money:10000,heart:-2},class:{gpa:.05},skip:{gpa:-.25},library:{gpa:.1,heart:-1},home:{heart:1},cafeteria:{},hall:{heart:1},shrine:{heart:1},club:{heart:1},karaoke:{money:-10000,heart:2},pc:{money:-3000,heart:1},cafe:{money:-2000,heart:1},gate:{},station:{},tutor:{money:20000},milk:{money:-1000,heart:1},hand:{heart:1},stamp:{heart:1},sun:{heart:1},lonely:{heart:-1},late:{gpa:-.1},focus:{gpa:-.3},rescue:{heart:2},drill:{heart:-1},truth:{jisim:1},cakes:{jisim:1},phone:{money:-100},ward:{heart:1}},
 rest:['home','hall','shrine','club','karaoke','pc','cafe'],
 choices:{dinner:[['Promise to make them proud.',{family:2,heart:-1}],['Tell them I want to draw.',{heart:1,family:-2,jisim:1}],['Keep eating.',{heart:-1}]],tutor:[['Start the timer. Drill him.',{money:5000,heart:-1}],['Ask him what he wants to do.',{}]],girl:[['Sit down. Ask to see the next drawing.',{jisim:1}],['Point out the time. Her class starts soon.',{}]],harvest:[['Stay for the holiday.',{money:30000,family:2,heart:-1}],['Catch the night bus back.',{jisim:1,family:-2,heart:1}]],shop:[['Pull on an apron.',{money:20000,family:1,heart:-1}],['Say I have to study.',{family:-1,gpa:.05}]],copy:[['Meet Ji-yeong outside.',{heart:-1,jisim:1}],['Let my name stay on the copies.',{heart:-2,gpa:-.2}],['Take the receipt to Professor Yun.',{heart:-1}]],birthday:[['Go with them.',{money:-10000,heart:3,jisim:1,gpa:-.1}],['Take my books to the library.',{gpa:.1,heart:-1}]],sick:[['Get up. Go now.',{gpa:-.25,family:1,jisim:1}],['Stay until the end of class.',{gpa:.05,heart:-2,family:-1}]],bridge:[['I still draw the backs of people’s heads.',{}],['I met someone who draws rooms.',{}],['Today my sister waited for me.',{}]],call:[['Tell her how tired I am.',{family:-1,jisim:1}],['Ask about tomorrow’s orders.',{family:1}]],lamp:[['Ask her what happened.',{jisim:1,heart:-1}],['Find a broom.',{}]],curfew:[['Cover for her.',{jisim:1,heart:-1}],['Tell the truth.',{family:1}]],jacket:[['Order a club jacket.',{money:-20000,jisim:1}],['Borrow one for the photograph.',{}]],open:[['Show them the page.',{jisim:1}],['Turn to a clean sheet.',{}]]},
-endings:{money:['Back to the shop','₩ 0','I can’t afford to stay. I’ll work at the shop for now.','money'],grades:['Academic warning','GPA 1.2','I got a warning. I need to talk to my professor.','gpa'],burnout:['Burnout','HEART 0','I’m too tired to go to class. I need a break.','heart'],passed:['Semester passed','合格 · Passed','I passed. I can come back next semester.'],hummingbird:['Hummingbird','','Eun-hee becomes someone’s Young-ji.']},
-conditions:['Pass the semester','Make time for So-ra’s drawings','Join the sketch club'],
+endings:{money:['Back to the shop','₩ 0','I can’t afford to stay. I’ll work at the shop for now.','money'],grades:['Academic warning','GPA 1.2','I got a warning. I need to talk to my professor.','gpa'],burnout:['Burnout','HEART 0','I’m too tired to go to class. I need a break.','heart'],passed:['Semester passed','合格 · Passed','I passed. I can come back next semester.'],hummingbird:['Hummingbird','','Eun-hee becomes Dong-hyeon’s Young-ji.']},
+conditions:['Pass the semester','Give Dong-hyeon 3 untimed lessons','Join the sketch club'],
 epilogue:['I came top of the class. I wish I had someone to tell.','I barely passed. I’m glad my friends are here.','My friends are waiting to celebrate with me.','I want a few minutes to myself before I call home.','Dad wants to put my grades up in the shop.','Mother asks if I can come early tomorrow.','Mum hardly said a word when I called.'],
 proverb:'相識滿天下 知心能幾人 · Many people know your face, but how many know your heart?',
 grades:[[4.5,'A+'],[4,'A0'],[3.5,'B+'],[3,'B0'],[2.5,'C+'],[2,'C0'],[1.5,'D+'],[1,'D0'],[0,'F']],courses:[['漢文講讀 · Hanmun reading',.3,'dictionary'],['儒學槪論 · Introduction to Confucian Studies',0,null],['大學英語 · College English',-.3,'english']],
@@ -849,7 +849,7 @@ window.STORY.scenes={
     "who": "eunhee",
     "face": "neutral",
     "thought": true,
-    "text": "My old teacher Young-ji always gave me time to answer."
+    "text": "I know that look. At fourteen, I was always afraid of getting it wrong. Young-ji let me take my time."
    },
    {
     "id": "tutor:15",
@@ -936,7 +936,7 @@ window.STORY.scenes={
     "id": "tutor_1:4",
     "who": "eunhee",
     "face": "neutral",
-    "text": "That’s it for today. See you next week!"
+    "text": "Will you show me the rest next week? We can leave the timer off."
    }
   ]
  },
@@ -6011,7 +6011,7 @@ window.STORY.scenes={
  }
 };
 window.STORY.shots={"prologue":["01.jpg","02.jpg","03.jpg","04.jpg","05.jpg","06.jpg","07.jpg","08.jpg","09.jpg","10.jpg","11.jpg"],"end_money":["01.jpg","02.jpg","03_02_ricecake.jpg","04.jpg","05.jpg"],"end_grades":["01.jpg","02.jpg","03.jpg","04.jpg","05.jpg"],"end_burnout":["01.jpg","02.jpg","03.jpg","04.jpg","05.jpg"],"end_passed":["01.jpg","02.jpg","03.jpg","04.jpg","05.jpg","06_01_eunma.jpg","07.jpg"],"end_hummingbird":["01.jpg","02.jpg","03.jpg","04.jpg","05.jpg","06.jpg","07.jpg","08_05_bridge.jpg","09.jpg"]};
-window.STORY.captions={"prologue":["Today I take the Suneung, Korea’s university entrance exam.","Mother was up before five making my lunch.","She wrote my name on the lid.","My first choice is Sungkyunkwan University in Seoul.","One last answer. Then I put my pen down.","All I can think about is getting in.","After weeks of waiting, I went to campus to check the results.","I found my number on the list. 0321. I got in.","I picked up my admission letter at the university.","I took it home. Dad read “Accepted” out loud.","Hummingbird in Sungkyunkwan"],"end_money":["There was a line for the day I’d come back.","I left it blank.","I knew the way here by heart.","Mother tied my apron from behind.","By noon I could fold the paper again."],"end_grades":["The room was empty when I went back.","My name was in the usual place.","I watched the blank space below it.","The stamp came down crooked.","I folded it with the red on the inside."],"end_burnout":["I heard the last bus go by.","The desk was only three steps away.","I couldn’t get up to turn off the lamp.","I remembered Young-ji’s quiet voice.","One finger at a time, she used to say."],"end_passed":["I read it twice. I’d passed.","The snow was already turning blue.","Someone had left flowers by the stone.","One more ring, I thought.","Then I heard the plates in the sink.","I told them I’d passed.","Mother asked when I’d be home."],"end_hummingbird":["At sketch club, they kept my chair for me.","I brought two pencils to the shop.","So-ra started with the window.","I waited while she drew the other chair.","She said I could sit wherever I liked.","I’d saved two leaves from October.","I took the drawing down to the river.","Su-hee and I stood there until dusk.","On the back she’d written, “Come again.”"]};
+window.STORY.captions={"prologue":["Today I take the Suneung, Korea’s university entrance exam.","Mother was up before five making my lunch.","She wrote my name on the lid.","My first choice is Sungkyunkwan University in Seoul.","One last answer. Then I put my pen down.","All I can think about is getting in.","After weeks of waiting, I went to campus to check the results.","I found my number on the list. 0321. I got in.","I picked up my admission letter at the university.","I took it home. Dad read “Accepted” out loud.","Hummingbird in Sungkyunkwan"],"end_money":["There was a line for the day I’d come back.","I left it blank.","I knew the way here by heart.","Mother tied my apron from behind.","By noon I could fold the paper again."],"end_grades":["The room was empty when I went back.","My name was in the usual place.","I watched the blank space below it.","The stamp came down crooked.","I folded it with the red on the inside."],"end_burnout":["I heard the last bus go by.","The desk was only three steps away.","I couldn’t get up to turn off the lamp.","I remembered Young-ji’s quiet voice.","One finger at a time, she used to say."],"end_passed":["I read it twice. I’d passed.","The snow was already turning blue.","Someone had left flowers by the stone.","One more ring, I thought.","Then I heard the plates in the sink.","I told them I’d passed.","Mother asked when I’d be home."],"end_hummingbird":["At sketch club, I tried drawing Dong-hyeon’s gears.","When I got to Daechi, he was erasing his.","“Mum says I’m too slow.”","For a moment I was fourteen again.","Young-ji used to wait for me to find the words.","“Take your time. Show me where it sticks.”","He slid his pencil over. “You turn this one.”","At the bridge, I knew what to write.","“Today I was the one who waited.”"]};
 Object.assign(window.STORY,{
 intro:'This story mentions family violence, illness and a real disaster. The Seongsu Bridge collapse is never shown.',synopsis:'Seoul, 1999. Five years after the film, Eun-hee starts her second semester at Sungkyunkwan University.',spring:'She commuted from Daechi-dong all spring.',
 photoEvents:{dinner:0,harvest:1,copy:2,sick:3,bridge:4},
@@ -6028,7 +6028,7 @@ Object.assign(window.STORY,{handText:'Young-ji’s exercise. One finger at a tim
 Object.assign(window.STORY,{
   stillFiles:['still_dinner.jpg','still_shop.jpg','still_mido.jpg','still_hospital.jpg','still_bridge.jpg','still_youngji.jpg'],
   remembrance:'A book from Young-ji. The lines I drew inside it.',
-  trueDrawing:'For Eun-hee',
+  trueDrawing:'For Eun-hee, from Dong-hyeon',
   dailyNames:['Sunday rest','One finger at a time','Banana milk','A family photo','Living costs'],
   radio:{idle:0,bed:.52,mill:.46,street:1.5,library:.76,cafe:1.1,bridge:1.65},
   fixedSchedule:{poster:0,festival:2,curfew:4,illness:5,lastGirl:5},
@@ -7312,7 +7312,7 @@ Object.assign(window.STORY,{
  "extraText": {
   "lesson": [
    "That timer always makes me nervous.",
-   "He thinks of a new question every week."
+   "I wait. He has another question, and this time he asks it."
   ],
   "copied": [
    "Was it Ji-yeong? I saw her here when I bought tape.",
@@ -7436,7 +7436,7 @@ Object.assign(window.STORY,{
   ],
   "tutor": [
    "Timed lessons",
-   "No timer · You drew together"
+   "No timer · He showed you how"
   ],
   "girl": [
    "So-ra shared her drawing",
