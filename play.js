@@ -1175,14 +1175,30 @@ function wardMotion(kind) {
   const ink='#49332b',skin=url('skin');
   const drawing=kind==='bed', writing=kind==='quote'||kind==='wrist';
   // A pen held between thumb and forefinger, pointing to the origin.
-  if(drawing||writing){
-    const pen=drawing ? p('M0 0L80 -19 592 -19 602 18 80 19Z','#f1c185',ink,2.5)+p('M74 -17Q81 -9 65 -2Q84 3 75 18L590 18V-18Z','#ca792e')+p('M75 -17L590 -17V-6L72 -6Z','#ffd472')+p('M75 9H592V18H75Z','#874321')+p('M0 0L23 -5Q20 0 23 6Z','#302e30') : p('M0 0L16 -4 39 -14 65 -17H550V18H65L39 13 16 4Z',url('metal'),ink,2.5)+p('M55 -17L552 -20V20L55 18Q48 0 55 -17Z','#273b50',ink,2)+line('M65 -11H549','#75899a',5)+line('M78 -16V17M85 -16V17','#d2ab6e',4)+oval(0,0,2.5,2.5,'#273544');
+  if(writing){
+    const pen=p('M0 0L16 -4 39 -14 65 -17H550V18H65L39 13 16 4Z',url('metal'),ink,2.5)+p('M55 -17L552 -20V20L55 18Q48 0 55 -17Z','#273b50',ink,2)+line('M65 -11H549','#75899a',5)+line('M78 -16V17M85 -16V17','#d2ab6e',4)+oval(0,0,2.5,2.5,'#273544');
     defs+=`<g id="${id}tool">${g('rotate(34)',p('M614 1Q711 -7 900 82L1521 340L1328 788L610 410L485 343Z',skin,ink,3)+p('M775 10Q694 260 531 414L1400 916L1610 262Z',url('blue'),ink,4)+line('M800 19Q717 286 552 424','#9d9f83',5)+oval(293,38,289,27,'#452c2555','none',1,soft)+p('M151 16 C181 -47 222 -124 329 -134 Q401 -127 505 -109 C577 -91 626 -26 711 3 L827 361 485 365 Q313 265 254 157 Q158 143 144 94 Q125 44 151 16Z',skin,ink,3)+p('M144 65Q194 89 269 54L322 112Q189 157 144 94Z','#b67357')+line('M157 77Q187 105 249 92M207 120Q256 141 287 116M369 -91Q410 -108 481 -88','#a56347',3)+pen+p('M127 -15 C123 -42 155 -65 199 -81 Q301 -125 373 -88 Q402 -79 436 -33 L397 -9 Q359 -29 298 -36 Q234 -30 184 -15 Q139 -4 127 -15Z',skin,ink,3)+p('M136 -23Q136 -48 185 -60Q203 -53 196 -29Q162 -14 136 -23Z',url('nail'),'#ad7156',2)+line('M277 -91Q283 -69 294 -58M288 -92Q294 -71 304 -61','#b37450',2)+p('M577 244Q420 243 328 154 C273 126 173 99 155 50 Q146 17 179 9 Q205 -3 258 5 C325 5 365 -4 449 2 Q535 26 627 114',skin,ink,3)+p('M169 52Q159 26 186 14Q226 6 253 17Q269 35 252 62Q217 71 169 52Z',url('nail'),'#b6785a',2)+line('M309 18Q296 43 318 70M317 22Q307 41 322 56M450 26Q499 53 501 81','#ad694b',2.5)+line('M175 34Q206 20 238 25','#fff1cd',4))}</g>`;
   }
-  // One local motion path drives both the nib and the line it leaves behind.
-  function trace(d,start,ms,color,width,scale=1,last=false){
-    const v=`--wm-start:${start}ms;--wm-span:${ms}ms;`;
-    return line(d,color,width,`class="wm-trace" pathLength="1" style="${v}"`)+`<g class="wm-tip${last?' wm-last':''}" style="${v}offset-path:path('${d}');">${g(`scale(${1/scale})`,use('tool'))}</g>`;
+  // The pencil point is the local origin. The wrist continues underneath the cuff.
+  function sketchGrip(){
+    const crease=(d,w=2.3)=>line(d,'#af6b51',w),nail=d=>p(d,url('nail'),'#aa654f',2);
+    defs+='<linearGradient id="'+id+'finger" x1="0" y1="0" x2="1" y2=".35"><stop stop-color="#f5c293"/><stop offset=".55" stop-color="#f6c99a"/><stop offset="1" stop-color="#f2bc8c" stop-opacity="0"/></linearGradient>';
+    const palm='M155 -6 C158 -38 198 -87 246 -107 Q268 -120 305 -110 L390 -92 C436 -82 459 -60 488 -14 C521 40 541 104 565 163 C577 198 598 222 646 261 L845 419 L607 685 L405 426 C388 403 365 388 331 370 C271 338 230 285 208 233 Q188 199 184 165 C152 149 140 122 144 98 Q113 73 131 35 Z';
+    const arm=p(palm,skin,ink,3.3)+p('M132 39Q157 6 226 9L292 157Q206 204 185 164Q146 141 144 98Q116 74 132 39Z','#9a46312e')+
+      crease('M145 98Q166 114 205 93M183 165Q208 169 228 144M210 234Q228 239 244 224M420 -42Q456 -21 465 7M490 82Q519 121 521 148')+
+      p('M331 396 Q456 361 588 191 L2260 1519 L1690 2260Z',url('blue'),ink,4)+
+      p('M331 396Q459 347 588 191L641 235Q532 372 382 458Z',url('cloth'),ink,3.5)+
+      line('M355 405Q485 352 603 216M375 432Q499 379 622 231','#c6ba97',4)+line('M454 477Q529 416 575 389M651 274L787 354','#192e33',4);
+    const pencil=g('rotate(-14)',p('M0 0L71 -16H613V16H71Z','#efca93',ink,2.6)+p('M0 0L23 -5L21 5Z','#33302d')+
+      p('M71 -15H586V15H71L76 6 68 0 74 -6Z','#d18930')+p('M71 -15H586V-6H74Z','#ffdb77')+p('M76 7H586V15H71Z','#954d24')+
+      p('M587 -15H625Q631 -15 631 -10V10Q631 15 625 15H587Z','#a05343',ink,2)+p('M576 -17H600V17H576Z',url('gold'),ink,2)+line('M582 -15V15M594 -15V15','#ffe7a0',2));
+    // One continuous index contour wraps over the shaft; the thumb overlaps from below.
+    const index=p('M449 -30C422 -69 394 -90 352 -100L296 -119Q258 -130 228 -112Q185 -86 143 -54 C114 -33 111 -3 133 10 C149 21 172 13 194 -2L263 -49 Q275 -57 295 -51L371 -21 C398 -8 430 12 448 40',url('finger'),'none')+
+      line('M449 -30C422 -69 394 -90 352 -100L296 -119Q258 -130 228 -112Q185 -86 143 -54C114 -33 111 -3 133 10C149 21 172 13 194 -2L263 -49Q275 -57 295 -51L339 -34',ink,3.2)+
+      nail('M132 -24Q144 -45 174 -56Q189 -56 198 -30Q178 -6 150 0Q130 3 132 -24Z')+line('M140 -24Q148 -37 166 -43','#fff0cf',3.4)+crease('M241 -96Q261 -83 264 -68M250 -101Q267 -91 271 -76M352 -77Q366 -66 370 -51M371 -21Q404 -9 420 16');
+    const thumb='M405 336C352 312 322 278 295 227C275 194 249 167 218 139L145 75C118 51 111 27 128 9C148 -12 184 -10 216 11Q252 36 299 54C367 80 426 134 454 211';
+    const front=p(thumb,url('finger'),'none')+line(thumb,ink,3.3)+nail('M133 28Q137 11 156 9Q180 8 208 30Q208 55 182 73Q148 61 133 28Z')+line('M143 29Q149 12 173 21','#fff1cf',4)+crease('M233 54Q218 65 215 88M244 56Q231 69 227 84M315 88Q343 112 349 131M360 286Q390 307 418 312M462 243Q471 263 485 273');
+    return `<g class="wardSketchHand" visibility="hidden">${g('scale(.84)',oval(293,172,206,103,'#452c2538','none',1,soft)+arm+pencil+index+front)}</g>`;
   }
   // Single-line cursive alphabet, units measured from the baseline.
   const abc={N:[30,'M0 1Q6 -20 4 -33Q10 -28 21 -2Q24 -31 29 -36'],P:[25,'M1 1L5 -32M0 -29C33 -46 32 -15 5 -14'],H:[29,'M5 -33L1 1M26 -35L22 0M0 -14Q16 -18 29 -17'],a:[19,'M15 -15C9 -24 -2 -10 2 -2Q6 5 15 -14Q11 5 20 -2'],c:[16,'M14 -13C12 -26 -3 -10 3 -2Q7 2 17 -5'],d:[20,'M14 -15C4 -22 -4 0 4 0Q14 1 19 -34Q13 -20 14 -2Q16 2 21 -3'],e:[16,'M0 -6C19 -8 13 -23 6 -15C-5 -4 3 7 17 -5'],i:[9,'M4 -16Q0 7 10 -3M6 -24L7 -25'],k:[18,'M2 0Q8 -22 7 -34M4 -7L17 -18M8 -10Q13 1 20 -2'],l:[11,'M1 -10Q16 -38 8 -34Q2 -30 2 -6Q3 4 12 -3'],m:[28,'M1 -17L1 0Q13 -32 11 -1Q27 -33 22 -4Q22 2 29 -3'],n:[19,'M2 -16L1 0Q15 -30 14 -5Q14 2 20 -3'],o:[18,'M14 -16C4 -21 -3 -3 5 0C12 3 19 -13 12 -16Q12 -10 19 -12'],p:[20,'M3 -15L0 12M2 -7C16 -31 24 -3 6 -1Q12 2 21 -4'],r:[15,'M2 -16L1 0Q5 -18 15 -16'],s:[15,'M14 -16C5 -21 0 -13 6 -10C25 -1 4 4 1 -2'],t:[14,'M7 -28Q-1 10 15 -4M0 -17L15 -18'],u:[20,'M2 -16C-3 7 9 3 15 -16Q11 5 21 -3'],w:[27,'M2 -16C-2 3 7 7 13 -13C10 11 26 -2 22 -17Q21 -10 28 -11'],x:[18,'M1 -17Q10 -1 19 0M16 -18L1 0'],y:[19,'M2 -17C-2 7 9 2 16 -17Q12 16 3 13C-6 10 12 2 20 -6'],',':[9,'M5 -2L2 6'],'.':[8,'M4 -1L5 -2']};
@@ -1227,18 +1243,8 @@ function wardMotion(kind) {
     bed+=f(body,'#d1d0b8')+clip('gown',body,times(11,i=>times(7,j=>{const x=815+i*35+(j%2)*17,y=377+j*35;return line(`M${x} ${y}l4 -5 4 5 -4 5Z`,'#807f70',1.5)}))+hatch(871,549,45,64,7))+fine('M867 400Q939 395 936 489Q920 554 991 574M912 461Q926 500 908 547M829 536Q898 536 922 557M952 411Q957 429 1014 427M1023 503Q978 553 985 581M889 387Q936 376 974 396',2.4);
     bed+=f(hair,'#796c5e')+clip('hair',hair,times(39,i=>{const x=585+i*6;return line(`M${x} ${505+rand()*65}Q${x-67} ${368+rand()*27} ${679+i*2} 328 Q${827+i} 334 ${859+i*2} 547`,i%4===0?'#fce4b56b':'#473d37aa',1+rand()*2.7)}))+fine('M608 484Q552 347 701 330M704 329Q845 317 854 433Q870 537 933 536M762 525Q802 532 817 572Q843 607 913 599M675 468Q658 522 611 495M749 529Q756 558 787 560',1.6);
     bed+=f(covers,'#e7d8bb')+clip('duvet',covers,hatch(1121,616,74,70,6)+hatch(1165,418,19,148,4))+fine('M1119 612Q1188 569 1284 593M1133 603Q1242 564 1379 587M1203 670Q1274 635 1368 645L1459 606M1177 432Q1214 388 1293 395M1136 550Q1187 532 1220 504M1285 450Q1327 413 1419 424M1372 629Q1429 579 1454 522',2.3)+f(front,'#f8ebcd')+fine('M1122 376Q1103 438 1066 457M1108 442Q1052 494 1048 548L995 586M1094 565Q1045 582 1018 619M1080 607Q1031 635 1009 678M1109 609Q1099 645 1064 662M1087 443Q1132 390 1125 372',2.3);
-    let time=100;
-    const lifts=['M1021 301Q822 254 617 476','M957 550Q949 531 926 583','M646 490Q678 369 821 387','M1159 399Q1155 365 1135 361','M998 688L998 688'];
-    const paths=contour.map(([d,ms],i)=>{
-      const span=ms-45, last=i===contour.length-1;
-      const out=trace(d,time,span,lead,3.6,1,last);
-      time+=span;
-      if(i>=4)return out;
-      const gap=[106,33,87,44][i];
-      time+=gap;
-      return out+trace(lifts[i],time-gap,gap,'none',1);
-    }).join('');
-    return `<g filter="${url('tooth')}" ${drawing?'class="wm-develop"':''}>${bed}</g>`+(drawing?paths:'');
+    const art=`<g filter="${url('tooth')}" ${drawing?'class="wardSketchArt"':''}>${bed}</g>`;
+    return drawing?art+contour.map(([d])=>line(d,lead,3.6,'class="wardContour"')).join('')+sketchGrip():art;
   }
   function book(){
     const leaf='M363 91Q940 82 1552 96L1545 1002Q928 991 368 1002Z';
@@ -1607,14 +1613,56 @@ function hospitalWriting(kind,place,done){
  surface.onpointerup=surface.onpointercancel=surface.onlostpointercapture=e=>{if(drag?.id!==e.pointerId)return;drag=null;run()};
 }
 
+// The ward sketch has a single moving hand. Ink and graphite use the same point
+// on the same SVG curve, even when a frame is skipped or the notebook is open.
+function wardSketchClock(root,reduced){
+  const hand=root.querySelector('.wardSketchHand'),art=root.querySelector('.wardSketchArt');
+  const paths=[...root.querySelectorAll('.wardContour')];
+  const segments=[];let time=0,previous=null;
+  for(const path of paths){
+    const len=path.getTotalLength(),a=path.getPointAtLength(0),b=path.getPointAtLength(len);
+    if(previous){
+      const d=Math.hypot(previous.x-a.x,previous.y-a.y);
+      if(d>1){const span=95+d*.39;segments.push({start:time,span,a:previous,b:a});time+=span;}
+    }
+    const span=110+len*.48;
+    segments.push({path,len,start:time,span,a,b});time+=span;previous=b;
+    path.setAttribute('stroke-dasharray',`${len+1} ${len+1}`);
+    path.setAttribute('stroke-dashoffset',len+1);
+  }
+  const ease=u=>u*u*(3-2*u),unit=u=>Math.max(0,Math.min(1,u));
+  function paint(ms){
+    const t=reduced?time+1:(ms-70)*time/2380;
+    art.style.opacity=String(.06+.94*ease(unit(ms/2450)));
+    let point=null,angle=0,alpha=unit(ms/80);
+    for(const {path,len,start,span,a,b} of segments){
+      const u=unit((t-start)/span),q=ease(u);
+      if(path){
+        const d=len*q;
+        path.setAttribute('stroke-dashoffset',u===0?len+1:len-d);
+        if(t>=start&&t<start+span)point=path.getPointAtLength(d);
+      }else if(t>=start&&t<start+span){
+        const lift=Math.sin(Math.PI*q);
+        point={x:a.x+(b.x-a.x)*q,y:a.y+(b.y-a.y)*q-26*lift};angle=-4*lift;
+      }
+    }
+    if(t<0)point=segments[0].a;
+    if(t>=time){const q=ease(unit((ms-2450)/280));point={x:previous.x+160*q,y:previous.y+55*q};alpha=1-q;}
+    if(reduced){art.style.opacity='1';alpha=0;}
+    hand.setAttribute('visibility',alpha>0?'visible':'hidden');hand.setAttribute('opacity',alpha);
+    hand.setAttribute('transform',`translate(${point.x} ${point.y}) rotate(${angle+(point.x-900)*.006})`);
+  }
+  paint(0);return reduced?null:paint;
+}
 function playMotion(kind,place,j,done){if(kind==='wrist'||kind==='quote')return hospitalWriting(kind,place,done);if(['pages','kitchen','workbook','gears','bedPage'].includes(kind))return bookPause(kind,place,j,done);const delay=({lamp:2800,fallLetter:2850,giveLetter:2850,foldLetter:2850,bed:3000,gears:2300,ring:1630,door:1700,kitchen:1710,bag:1630,slippers:2300,reach:2100,leaf:2200})[kind]||2150;
  let end=false;const skip=()=>{if(end||!root.isConnected||overlay)return;end=true;done()};const room=kind==='door'?'copy':kind==='slippers'?'ward':kind==='notes'&&j.id==='sick'?'class':place;
  view('motion',bg(room)+`<div class="motionWash" data-kind="${kind}">${motionArt(kind)}</div>`+btn('next','<span>▸</span>','passMotion',false,'aria-label="Skip animation"'),skip);
  const root=V.querySelector('.motionWash');
+ const pencil=kind==='bed'?wardSketchClock(root,matchMedia('(prefers-reduced-motion: reduce)').matches):null;
  const sound=({lamp:[[1200,175],[1260,1500],[1290,1190],[1340,965],[1440,1725],[1620,1125]],ring:[[80,830],[178,1160],[280,830],[690,830],[786,1160],[880,830]],door:[[264,637],[445,818]],chalk:[[446,245],[951,175]],slippers:[[652,138],[1309,144]],timer:[[640,317],[1210,452]],gears:[[800,380],[1020,450],[1240,520]],stamp:[[820,144]],birds:[[557,1244],[650,1480]],mic:[[350,392],[650,493],[980,587]],music:[[275,392],[515,523],[810,466],[1120,523]],pan:[[696,330]],flower:[[980,617],[1130,784]]})[kind]||[];
  if(['pages','slip','copier','notes','fallLetter','giveLetter','foldLetter','envelope','receipt','workbook','bedPage','songs','shuffle','kitchen'].includes(kind))sound.push([kind==='fallLetter'?817:330,0]);
  let elapsed=0,last=performance.now(),index=0,held=false;
- const tick=now=>{if(end||!root.isConnected)return;const hold=!!overlay||document.hidden;if(held!==hold){held=hold;for(const a of root.getAnimations({subtree:true})){if(a.playState==='finished')continue;hold?a.pause():a.play()}}if(!hold){elapsed+=Math.min(110,now-last);while(index<sound.length&&elapsed>=sound[index][0]){const [,hz]=sound[index++];hz?beep(hz,.08):turnSound()}if(elapsed>=delay)return skip()}last=now;requestAnimationFrame(tick)};requestAnimationFrame(tick)
+ const tick=now=>{if(end||!root.isConnected)return;const hold=!!overlay||document.hidden;if(held!==hold){held=hold;for(const a of root.getAnimations({subtree:true})){if(a.playState==='finished')continue;hold?a.pause():a.play()}}if(!hold){elapsed+=Math.max(0,Math.min(pencil?50:110,now-last));if(pencil)pencil(elapsed);while(index<sound.length&&elapsed>=sound[index][0]){const [,hz]=sound[index++];hz?beep(hz,.08):turnSound()}if(elapsed>=delay)return skip()}last=now;requestAnimationFrame(tick)};requestAnimationFrame(tick)
 }
 
 function handMotion(root,done,k){
