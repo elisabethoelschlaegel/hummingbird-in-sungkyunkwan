@@ -9,3 +9,5 @@ The game saves at the start of each playable week in this browser. New game star
 Photo board → Map & field notes: choose a pin to see the place and its address in English and Korean. The map works offline. Only external map links require internet access.
 
 For sources, artwork and music credits see CREDITS.md.
+
+Five locations, ten original photos. Reach each event to unlock its print. Click Flip photo or the print itself to turn it over and see Lisa there. Revisit unlocked pairs in Photo board. With reduced motion on, flip manually. Both sides are included in the files, so share only with your intended audience.
