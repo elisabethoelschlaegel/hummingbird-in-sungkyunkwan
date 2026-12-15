@@ -8,7 +8,9 @@
 
 ## Before the game: *House of Hummingbird* (벌새, 2018)
 
-[**98%** on Rotten Tomatoes](https://www.rottentomatoes.com/m/house_of_hummingbird) (49 critics’ reviews) · [**Berlinale 2019** · Generation 14plus Grand Prix](https://www.koreanfilm.co.uk/films/house-of-hummingbird/) · [**Tribeca 2019** · Best International Narrative Feature](https://tribecafilm.com/news/tribeca-film-festival-2019-jury-awards-winners)
+[**No. 18** on *The Guardian’s* list of modern South Korean cinema classics](https://www.theguardian.com/film/2020/feb/13/classics-of-modern-south-korean-cinema-ranked) · [**98%** on Rotten Tomatoes](https://www.rottentomatoes.com/m/house_of_hummingbird) (49 critics’ reviews)
+
+[**Berlinale 2019** · Generation 14plus Grand Prix](https://www.koreanfilm.co.uk/films/house-of-hummingbird/) · [**Tribeca 2019** · Best International Narrative Feature](https://tribecafilm.com/news/tribeca-film-festival-2019-jury-awards-winners)
 
 **Seoul, 1994.** In [Kim Bora’s coming-of-age film](https://www.berlinale.de/en/2019/programme/201913130.html), fourteen-year-old Eun-hee draws comics, helps at her parents’ rice cake shop and sneaks off to karaoke. At school, everyone wants to know how she ranks. At home, her parents are always fighting. It’s hard to get anyone to listen.
 
