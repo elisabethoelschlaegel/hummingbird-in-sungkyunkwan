@@ -42,6 +42,14 @@ The library is open. Sketch club is meeting. Rent is due next week. And if you g
 
 You can pass the semester without ever finding out what those gears do.
 
+## Same campus, 27 years apart
+
+In 1999, Eun-hee sketches the ginkgo trees outside Myeongnyundang. In fall 2026, I spent my exchange semester on that same Seoul campus. That’s what makes the map and photo cards so personal to me.
+
+Eun-hee majors in Confucian and Oriental Studies. I took *Learning and Experiencing Confucian Culture*, where we practiced calligraphy and took part in a tea ceremony.
+
+SKKU isn’t one of Korea’s “Big Three” (SKY), but it was Eun-hee’s first choice. In the 2027 *Times Higher Education* rankings, it placed [No. 1 among South Korea’s private universities](https://eng.skku.edu/skku/campus/skk_comm/press.do?article.offset=10&articleLimit=10&articleNo=140225&mode=view).
+
 ## Five places, ten photographs
 
 In December 2026, I went looking for Eun-hee’s Seoul. At each stop I took two photos: one of the place, and one of me there. Both went into the game.
