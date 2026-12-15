@@ -8,33 +8,29 @@
 
 ## Before the game: *House of Hummingbird* (벌새, 2018)
 
-[**No. 18** on *The Guardian’s* list of modern South Korean cinema classics](https://www.theguardian.com/film/2020/feb/13/classics-of-modern-south-korean-cinema-ranked) · [**98%** on Rotten Tomatoes](https://www.rottentomatoes.com/m/house_of_hummingbird) (49 critics’ reviews)
+[**No. 18** · *The Guardian’s* modern South Korean cinema classics](https://www.theguardian.com/film/2020/feb/13/classics-of-modern-south-korean-cinema-ranked) · [**98%** on Rotten Tomatoes](https://www.rottentomatoes.com/m/house_of_hummingbird)
 
 [**Berlinale 2019** · Generation 14plus Grand Prix](https://www.koreanfilm.co.uk/films/house-of-hummingbird/) · [**Tribeca 2019** · Best International Narrative Feature](https://tribecafilm.com/news/tribeca-film-festival-2019-jury-awards-winners)
 
-**Seoul, 1994.** In [Kim Bora’s coming-of-age film](https://www.berlinale.de/en/2019/programme/201913130.html), fourteen-year-old Eun-hee draws comics, helps at her parents’ rice cake shop and sneaks off to karaoke. At school, everyone wants to know how she ranks. At home, her parents are always fighting. It’s hard to get anyone to listen.
+**Seoul, 1994.** In [Kim Bora’s film](https://www.berlinale.de/en/2019/programme/201913130.html), fourteen-year-old Eun-hee feels invisible at home and judged by her grades at school. Then Young-ji, her new teacher, takes an interest in her comics and listens.
 
-Then Young-ji arrives at her after-school academy. She takes Eun-hee’s drawings seriously and gives her time to speak. For once, an adult wants to know what’s going on in her life.
-
-That’s the relationship I wanted to explore in *Hummingbird in Sungkyunkwan*.
-
-> **What if, five years later, Eun-hee got the chance to be someone else’s Young-ji?**
+> **Five years later, can Eun-hee be someone else’s Young-ji?**
 
 ## “Do we have to use the timer?”
 
-**Seoul, September 1999.** In this unofficial continuation, you play as Eun-hee, now a first-year student at Sungkyunkwan University. You’ve come to Daechi-dong to tutor a fifteen-year-old in English. His mother wants a whole page done in three minutes.
+**Seoul, 1999.** You’re Eun-hee, a first-year student at Sungkyunkwan University. You tutor fifteen-year-old Dong-hyeon in Daechi-dong. His mother wants a page of English exercises done in three minutes.
 
 Dong-hyeon has drawn tiny gears next to every wrong answer.
 
 ![Eun-hee and Dong-hyeon at his desk. He asks whether they have to use the timer.](assets/scene-question.jpg)
 
-You recognize that look. This time, you’re on the other side of the desk.
+Now you’re on the other side of the desk.
 
 **Do you start the test, or ask him how the gears turn?**
 
 [![The playable decision: a three-minute timer beside an English workbook filled with pencil drawings.](assets/scene-choice.jpg)](https://hummingbird-in-sungkyunkwan.vercel.app/)
 
-Your choice sets the pace for every lesson that follows. If you put the timer away, you’ll have to come back week after week to give Dong-hyeon the kind of attention Young-ji gave you.
+Your choice shapes every lesson that follows.
 
 ## One semester, seven weeks, five endings
 
