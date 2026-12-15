@@ -6,25 +6,35 @@
   <strong><a href="https://hummingbird-in-sungkyunkwan.vercel.app/">Play in your browser ↗</a></strong> &nbsp; · &nbsp; <a href="#five-places-ten-photographs">Seoul fieldwork</a> &nbsp; · &nbsp; <a href="#inside-the-game">Inside the game</a>
 </p>
 
+## Before the game: *House of Hummingbird* (벌새, 2018)
+
+[**98%** on Rotten Tomatoes](https://www.rottentomatoes.com/m/house_of_hummingbird) (49 critics’ reviews) · [**Berlinale 2019** · Generation 14plus Grand Prix](https://www.koreanfilm.co.uk/films/house-of-hummingbird/) · [**Tribeca 2019** · Best International Narrative Feature](https://tribecafilm.com/news/tribeca-film-festival-2019-jury-awards-winners)
+
+**Seoul, 1994.** In [Kim Bora’s coming-of-age film](https://www.berlinale.de/en/2019/programme/201913130.html), fourteen-year-old Eun-hee draws comics, helps at her parents’ rice cake shop and sneaks off to karaoke. At school, everyone wants to know how she ranks. At home, her parents are always fighting. It’s hard to get anyone to listen.
+
+Then Young-ji arrives at her after-school academy. She takes Eun-hee’s drawings seriously and gives her time to speak. For once, an adult wants to know what’s going on in her life.
+
+That’s the relationship I wanted to explore in *Hummingbird in Sungkyunkwan*.
+
+> **What if, five years later, Eun-hee got the chance to be someone else’s Young-ji?**
+
 ## “Do we have to use the timer?”
 
-Seoul, September 1999. You’re Eun-hee, a first-year student at Sungkyunkwan University. You’ve come to Daechi-dong to tutor a fifteen-year-old in English. His mother wants a whole page done in three minutes.
+**Seoul, September 1999.** In this unofficial continuation, you play as Eun-hee, now a first-year student at Sungkyunkwan University. You’ve come to Daechi-dong to tutor a fifteen-year-old in English. His mother wants a whole page done in three minutes.
 
 Dong-hyeon has drawn tiny gears next to every wrong answer.
 
 ![Eun-hee and Dong-hyeon at his desk. He asks whether they have to use the timer.](assets/scene-question.jpg)
 
-Five years ago, you were the one trying to find the right answer. Your teacher, Young-ji, gave you time. Now you’re on the other side of the desk.
+You recognize that look. This time, you’re on the other side of the desk.
 
 **Do you start the test, or ask him how the gears turn?**
 
 [![The playable decision: a three-minute timer beside an English workbook filled with pencil drawings.](assets/scene-choice.jpg)](https://hummingbird-in-sungkyunkwan.vercel.app/)
 
-What you choose here changes every lesson that follows.
+Your choice sets the pace for every lesson that follows. If you put the timer away, you’ll have to come back week after week to give Dong-hyeon the kind of attention Young-ji gave you.
 
 ## One semester, seven weeks, five endings
-
-*Hummingbird in Sungkyunkwan* is an unofficial, playable continuation of Kim Bora’s *House of Hummingbird* (벌새). The film follows Eun-hee at fourteen in 1994. This game imagines her first autumn at university in 1999.
 
 Each week gives you four turns: morning, afternoon, night and weekend. The pager in the corner keeps track of your grades, your money and how much energy you have left. It also tells you when someone needs you.
 
